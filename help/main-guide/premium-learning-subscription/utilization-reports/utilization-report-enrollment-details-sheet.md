@@ -47,4 +47,4 @@ ht-degree: 0%
 - 每一行=一个课程注册，而不是一个学习者。 具有3个课程的学习者会出现3次。
 - 自定进度的行将始终显示班级交付状态、出席情况、班级开始/结束以及时区的空白 — 这些列仅适用于实时会话。
 
-**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case)。
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
