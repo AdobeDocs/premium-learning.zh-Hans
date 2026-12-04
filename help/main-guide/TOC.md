@@ -1,11 +1,12 @@
 ---
 user-guide-title: Premium Learning帮助中心
 user-guide-description: 查找有关Premium Learning的答案，包括订阅权益和续订、同类群和实时讲师课程准备、系统要求、重新安排和取消以及技术支持。
+hold: true
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 autotag-review: '2026-10-28T16:28:39.221Z'
-source-git-commit: ea8aef57af35db4bf6c0feeadc30990abbc7eb48
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
 source-wordcount: '146'
 ht-degree: 3%
@@ -40,5 +41,5 @@ ht-degree: 3%
     - [准备现场讲师课程](/help/main-guide/live-instructor-course-readiness/course-preparation/prepare-for-live-instructor-course.md)
     - [加入实时讲师课程讲座](/help/main-guide/live-instructor-course-readiness/course-preparation/join-live-instructor-course-session.md)
   - 系统要求 {#lic-system-requirements}
-    - [现场讲师课程系统要求](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
+    - [实时课程的系统要求](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
     - [按解决方案列出的其他系统要求](/help/main-guide/live-instructor-course-readiness/system-requirements/additional-system-requirements-by-solution.md)
