@@ -1,15 +1,16 @@
 ---
 title: 了解您的注册详细信息表
 description: 了解如何解释学习利用率报告注册详细信息表中的字段。
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '403'
+source-wordcount: '404'
 ht-degree: 0%
 ---
 
@@ -46,4 +47,4 @@ ht-degree: 0%
 - 每一行=一个课程注册，而不是一个学习者。 具有3个课程的学习者会出现3次。
 - 自定进度的行将始终显示班级交付状态、出席情况、班级开始/结束以及时区的空白 — 这些列仅适用于实时会话。
 
-**此处未列出问题？ [联系我们](https://adobe.service-now.com/adls?category=9)。**
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。

@@ -1,15 +1,16 @@
 ---
 title: 同类群组实时会话的系统要求
 description: 使用Adobe Connect设置指南、硬件和软件要求以及技术支持资源为同类群组实时会话做好准备。
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '369'
 ht-degree: 0%
 ---
 
@@ -52,5 +53,4 @@ a)如果已安装桌面应用程序并且您遇到问题，请卸载Adobe Connec
 >
 >请勿登录。 只需测试一下，您是否可以访问浏览器中的链接，而不用被贵公司的网络阻止。 您可能会看到消息“您的Adobe ID未关联到您的Adobe Experience Cloud解决方案帐户”，这属于正常情况。 此链接并非旨在让学习者提前访问任何内容。 在课程的第一天，您的讲师将提供登录凭据。
 
-
-
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。

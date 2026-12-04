@@ -1,18 +1,19 @@
 ---
-title: 现场讲师课程系统要求
+title: 实时课程的系统要求
 description: 了解现场讲师课程的Adobe Connect、硬件和软件要求。 在课开始之前检查您的系统。
+hold: true
 autotag-review: '2026-10-12T16:22:56.996Z'
 TQID: 'https://experienceleague.adobe.com/voxnxb196Od3hppzO-R9oY-iciTyHc-x6myezUvsAME'
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '358'
+source-wordcount: '371'
 ht-degree: 0%
 ---
 
-# 现场讲师课程系统要求
+# 实时课程的系统要求
 
 ## 为Adobe Connect做好准备
 
@@ -47,3 +48,5 @@ ht-degree: 0%
 >[!NOTE]
 >
 >请勿登录。 请简单地测试一下，您是否可以访问浏览器中的链接，而不用被公司网络阻止。 您可能会看到“您的Adobe ID未关联到Adobe Experience Cloud解决方案帐户”消息，这属于正常情况。 这些链接不适用于学习者，学习者在您上课之前提前访问任何内容。 在课程的第一天，您的讲师将提供登录凭据。
+
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
