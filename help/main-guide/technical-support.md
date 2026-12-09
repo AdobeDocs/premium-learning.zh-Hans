@@ -1,14 +1,13 @@
 ---
 title: 访问培训时遇到技术问题
 description: 了解培训访问问题、Adobe Connect性能问题、会议室访问、按需内容播放和沙盒环境的步骤和支持资源。
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 0%
