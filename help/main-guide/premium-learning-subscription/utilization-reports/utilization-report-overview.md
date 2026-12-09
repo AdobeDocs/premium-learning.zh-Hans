@@ -38,4 +38,4 @@ ht-degree: 0%
 
 更新的报表还包含以前不可用的其他见解，例如更详细的完成信息和学习者不秀的可见性，让您更全面地了解组织的学习活动。
 
-**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case)。
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
