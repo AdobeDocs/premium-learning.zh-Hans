@@ -1,14 +1,13 @@
 ---
 title: 访问培训时遇到技术问题
 description: 了解培训访问问题、Adobe Connect性能问题、会议室访问、按需内容播放和沙盒环境的步骤和支持资源。
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 0%
@@ -32,8 +31,8 @@ ht-degree: 0%
 - 尝试使用替代浏览器。
 - 尝试替代网络或设备。 您组织的网络或防火墙设置可能会阻止访问虚拟会议室。 如果可用，请尝试使用其他网络或个人设备。
 - 启用音频设备设置。
-- 查看Adobe Connect的[技术规范](https://helpx.adobe.com/cn/adobe-connect/connect-tech-spec/12-10-technical-specifications.html)。
-- 按照工程部门的建议，允许列表所需的域、IP地址和网络端口。 我们建议与贵组织的IT团队共享此[相关的Adobe文章](https://helpx.adobe.com/cn/adobe-connect/firewall-proxy-server-configuration-adobe-connect.html)，以便他们能够允许所需的UDP和TCP端口并确保媒体连接正常。
+- 查看Adobe Connect的[技术规范](https://helpx.adobe.com/adobe-connect/connect-tech-spec/12-10-technical-specifications.html)。
+- 按照工程部门的建议，允许列表所需的域、IP地址和网络端口。 我们建议与贵组织的IT团队共享此[相关的Adobe文章](https://helpx.adobe.com/adobe-connect/firewall-proxy-server-configuration-adobe-connect.html)，以便他们能够允许所需的UDP和TCP端口并确保媒体连接正常。
 
 **其他Adobe Connect资源：**
 
@@ -47,7 +46,7 @@ ht-degree: 0%
 使用日历邀请中的个性化链接加入会议室。
 
 如果您缺少日历邀请或无法从个性化链接加入，请按照以下备份步骤启动会议室：
-1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/zh-hans/premium/learnings)。
+1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings)。
 1. 导航到&#x200B;**[!UICONTROL 正在学习]**&#x200B;部分。
 1. 在&#x200B;**[!UICONTROL Live Instructor]**&#x200B;下，找到您的课程。
 1. 您应会看到概述。 切换到&#x200B;**[!UICONTROL 会话详细信息]**&#x200B;选项卡并找到您所在的日期。
@@ -58,7 +57,7 @@ ht-degree: 0%
 使用日历邀请中的个性化链接加入会议室。
 
 如果您缺少日历邀请或无法从个性化链接加入，请按照以下备份步骤启动会议室：
-1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/zh-hans/premium/learnings)。
+1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings)。
 1. 导航到&#x200B;**[!UICONTROL 正在学习]**&#x200B;部分。
 1. 找到同类群组。
 1. 导航到相应的周并展开会话。
@@ -66,14 +65,14 @@ ht-degree: 0%
 
 ## 播放点播视频时出现问题（无法加载视频、播放器卡住、模块缺失等）。 我该怎么办？
 
-如果您尝试清除浏览器缓存未成功，请[联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)并提供屏幕快照、按需课程标题和问题描述。
+如果您尝试清除浏览器缓存未成功，请[联系我们](https://experienceleague.adobe.com/support/v2/en/open-case)并提供屏幕快照、按需课程标题和问题描述。
 
 ## 我的沙盒环境存在问题。
 
-如果您的沙盒环境已完成配置，但您遇到访问问题，请[联系我们的环境支持团队](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
+如果您的沙盒环境已完成配置，但您遇到访问问题，请[联系我们的环境支持团队](https://experienceleague.adobe.com/support/v2/en/open-case)。
 
 ## 电子邮件可投放性提示
 
 学习电子邮件和日历邀请从[plsnore@adobe.com](mailto:plsnore@adobe.com)（无回复地址）发送。 为确保您收到重要更新，请将此电子邮件地址添加到您的联系人或安全发件人列表。 如果您认为错过了电子邮件，请检查垃圾邮件或垃圾邮件文件夹，以及任何过滤的收件箱选项卡（例如Outlook中的&#x200B;**[!UICONTROL 其他]**&#x200B;选项卡）。
 
-**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case)。

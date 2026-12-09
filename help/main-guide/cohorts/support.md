@@ -1,14 +1,13 @@
 ---
 title: 同类群组支持
 description: 了解如何查找缺少的同类群组日历邀请、从“我的学习”启动实时会话以及获取有关沙盒环境和Adobe Connect问题的帮助。
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '312'
 ht-degree: 0%
@@ -24,7 +23,7 @@ ht-degree: 0%
 
 如果您缺少日历邀请，请按照以下备份步骤启动会议室：
 
-1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/zh-hans/premium/learnings)。
+1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings)。
 1. 导航到&#x200B;**[!UICONTROL 正在学习]**&#x200B;部分。
 1. 找到同类群组。
 1. 导航到相应的周并展开会话。
@@ -34,7 +33,7 @@ ht-degree: 0%
 
 如果您无法从日历邀请内的个性化链接加入，请按照以下备份步骤启动会议室：
 
-1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/zh-hans/premium/learnings)。
+1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings)。
 1. 导航到&#x200B;**[!UICONTROL 正在学习]**&#x200B;部分。
 1. 找到同类群组。
 1. 导航到相应的周并展开会话。
@@ -44,7 +43,7 @@ ht-degree: 0%
 
 您将在同类群组第一天获得对沙盒环境的访问权限。
 
-如果您在进行同类群组活动时遇到任何环境问题，请[联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)，并提供您遇到的问题的详细说明。
+如果您在进行同类群组活动时遇到任何环境问题，请[联系我们](https://experienceleague.adobe.com/support/v2/en/open-case)，并提供您遇到的问题的详细说明。
 
 ## 我遇到了Adobe Connect的问题。
 

@@ -1,7 +1,6 @@
 ---
 title: 利用率报表概述
 description: 了解Premium Learning订阅利用率报表，包括报表访问、可用的历史数据和来自先前报表的更改。
-hold: true
 autotag-review: '2026-10-19T15:42:56.241Z'
 TQID: 'https://experienceleague.adobe.com/DKaonydya8AzyNltcvU-gTpn8HmWIrt8mN0hDZTqZwM'
 product_v2:
@@ -10,7 +9,7 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '246'
 ht-degree: 0%
@@ -39,4 +38,4 @@ ht-degree: 0%
 
 更新的报表还包含以前不可用的其他见解，例如更详细的完成信息和学习者不秀的可见性，让您更全面地了解组织的学习活动。
 
-**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case)。

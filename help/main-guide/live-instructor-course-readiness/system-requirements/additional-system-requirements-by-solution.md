@@ -1,7 +1,6 @@
 ---
 title: 按解决方案列出的其他系统要求
 description: 查看选定解决方案的其他系统要求。
-hold: true
 autotag-review: '2026-10-12T16:22:41.915Z'
 TQID: 'https://experienceleague.adobe.com/EBrmc-CFkCnw6k2MS692tpo8c29vbhgKOWfe-sEfwHQ'
 product_v2:
@@ -12,7 +11,7 @@ topic_v2:
     internal-label: Accessibility
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '292'
 ht-degree: 2%
@@ -55,7 +54,7 @@ AEP的一些技术课程使用&#x200B;**Postman**&#x200B;进行API相关活动�
 
 我们建议下载并安装以下Chrome扩展：
 
-* [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/debugger/home)
+* [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/en/docs/experience-platform/debugger/home)
 * [Adobe Target可视化体验编辑器](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca?pli=1)
 
-**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case)。
