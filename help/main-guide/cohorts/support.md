@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '312'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,7 @@ ht-degree: 0%
 
 如果您缺少日历邀请，请按照以下备份步骤启动会议室：
 
-1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/zh-hans/premium/learnings)。
+1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings)。
 1. 导航到&#x200B;**[!UICONTROL 正在学习]**&#x200B;部分。
 1. 找到同类群组。
 1. 导航到相应的周并展开会话。
@@ -33,7 +33,7 @@ ht-degree: 0%
 
 如果您无法从日历邀请内的个性化链接加入，请按照以下备份步骤启动会议室：
 
-1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/zh-hans/premium/learnings)。
+1. 转到[**[!UICONTROL 我的学习&#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings)。
 1. 导航到&#x200B;**[!UICONTROL 正在学习]**&#x200B;部分。
 1. 找到同类群组。
 1. 导航到相应的周并展开会话。
@@ -41,9 +41,9 @@ ht-degree: 0%
 
 ## 我的环境出了点问题。
 
-您将在同类群组第一天获得对沙盒环境的访问权限。
+您将在同类群组开始前24小时获得对沙盒环境的访问权限。
 
-如果您在进行同类群组活动时遇到任何环境问题，请[联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)，并提供您遇到的问题的详细说明。
+如果您在进行同类群组活动时遇到任何环境问题，请[联系我们](https://experienceleague.adobe.com/support/v2/en/open-case)，并提供您遇到的问题的详细说明。
 
 ## 我遇到了Adobe Connect的问题。
 
