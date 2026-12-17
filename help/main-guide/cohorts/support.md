@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '312'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 
@@ -41,9 +41,9 @@ ht-degree: 0%
 
 ## 我的环境出了点问题。
 
-您将在同类群组第一天获得对沙盒环境的访问权限。
+您将在同类群组开始前24小时获得对沙盒环境的访问权限。
 
-如果您在进行同类群组活动时遇到任何环境问题，请[联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)，并提供您遇到的问题的详细说明。
+如果您在进行同类群组活动时遇到任何环境问题，请[联系我们](https://experienceleague.adobe.com/support/v2/zh-hans/open-case)，并提供您遇到的问题的详细说明。
 
 ## 我遇到了Adobe Connect的问题。
 
