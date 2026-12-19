@@ -57,4 +57,4 @@ AEP的一些技术课程使用&#x200B;**Postman**&#x200B;进行API相关活动�
 * [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/debugger/home)
 * [Adobe Target可视化体验编辑器](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca?pli=1)
 
-**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/zh-hans/open-case)。
