@@ -33,4 +33,4 @@ ht-degree: 0%
 
 访问[条款和条件](/help/main-guide/terms-and-conditions.md)，了解有关重新计划、取消和不显示政策的完整信息。
 
-**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/zh-hans/open-case)。

@@ -52,4 +52,4 @@ a)如果已安装桌面应用程序并且您遇到问题，请卸载Adobe Connec
 >
 >请勿登录。 只需测试一下，您是否可以访问浏览器中的链接，而不用被贵公司的网络阻止。 您可能会看到消息“您的Adobe ID未关联到您的Adobe Experience Cloud解决方案帐户”，这属于正常情况。 此链接并非旨在让学习者提前访问任何内容。 在课程的第一天，您的讲师将提供登录凭据。
 
-**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/zh-hans/open-case)。

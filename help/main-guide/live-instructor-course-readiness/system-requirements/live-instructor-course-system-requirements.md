@@ -48,4 +48,4 @@ ht-degree: 0%
 >
 >请勿登录。 请简单地测试一下，您是否可以访问浏览器中的链接，而不用被公司网络阻止。 您可能会看到“您的Adobe ID未关联到Adobe Experience Cloud解决方案帐户”消息，这属于正常情况。 这些链接不适用于学习者，学习者在您上课之前提前访问任何内容。 在课程的第一天，您的讲师将提供登录凭据。
 
-**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/zh-hans/open-case)。

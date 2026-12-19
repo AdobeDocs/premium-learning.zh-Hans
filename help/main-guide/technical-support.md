@@ -65,14 +65,14 @@ ht-degree: 0%
 
 ## 播放点播视频时出现问题（无法加载视频、播放器卡住、模块缺失等）。 我该怎么办？
 
-如果您尝试清除浏览器缓存未成功，请[联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)并提供屏幕快照、按需课程标题和问题描述。
+如果您尝试清除浏览器缓存未成功，请[联系我们](https://experienceleague.adobe.com/support/v2/zh-hans/open-case)并提供屏幕快照、按需课程标题和问题描述。
 
 ## 我的沙盒环境存在问题。
 
-如果您的沙盒环境已完成配置，但您遇到访问问题，请[联系我们的环境支持团队](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
+如果您的沙盒环境已完成配置，但您遇到访问问题，请[联系我们的环境支持团队](https://experienceleague.adobe.com/support/v2/zh-hans/open-case)。
 
 ## 电子邮件可投放性提示
 
 学习电子邮件和日历邀请从[plsnore@adobe.com](mailto:plsnore@adobe.com)（无回复地址）发送。 为确保您收到重要更新，请将此电子邮件地址添加到您的联系人或安全发件人列表。 如果您认为错过了电子邮件，请检查垃圾邮件或垃圾邮件文件夹，以及任何过滤的收件箱选项卡（例如Outlook中的&#x200B;**[!UICONTROL 其他]**&#x200B;选项卡）。
 
-**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hans)。
+**此处未列出问题？** [联系我们](https://experienceleague.adobe.com/support/v2/zh-hans/open-case)。
